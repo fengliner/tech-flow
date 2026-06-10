@@ -1,0 +1,70 @@
+{
+  "today": {
+    "briefId": "2026-06-10-am",
+    "date": "2026-06-10",
+    "title": "今日科技晨报",
+    "greeting": "早上好，今天的 AI 圈继续很热，但值得你真正花时间看的只有这几件事。",
+    "durationText": "7 分钟",
+    "generatedAt": "08:00",
+    "audioUrl": "",
+    "stats": {
+      "sourceCount": 18,
+      "itemCount": 8,
+      "savedMinutes": 42
+    },
+    "items": [
+      {
+        "id": "openai-agent-sdk",
+        "title": "Agent 工作流正在从 Demo 走向可维护工程",
+        "sourceName": "OpenAI Blog",
+        "sourceType": "official",
+        "category": "AI",
+        "publishedAt": "07:15",
+        "importance": 5,
+        "readTime": "2 分钟",
+        "url": "https://openai.com/blog/",
+        "summary": "多家 AI 平台继续把工具调用、记忆、评估和权限控制产品化。对开发者来说，重点不只是模型能力，而是 Agent 运行时是否可观测、可回放、可控成本。",
+        "whyItMatters": "如果你在公司内部做 AI 应用，今年的竞争点会越来越像后端工程，而不是单次提示词。"
+      },
+      {
+        "id": "local-first-ai",
+        "title": "本地优先 AI 工具重新升温",
+        "sourceName": "Hacker News",
+        "sourceType": "community",
+        "category": "开发者工具",
+        "publishedAt": "06:40",
+        "importance": 4,
+        "readTime": "1 分钟",
+        "url": "https://news.ycombinator.com/",
+        "summary": "围绕本地向量库、小模型推理和隐私数据处理的工具讨论升温。小团队开始用混合架构，把敏感信息留在本地，把复杂推理交给云端模型。",
+        "whyItMatters": "这可能是个人知识库、企业内网助手和开发者工具的共同落点。"
+      },
+      {
+        "id": "product-launch-radar",
+        "title": "独立开发者产品更重视可分享的每日结果",
+        "sourceName": "Product Hunt",
+        "sourceType": "community",
+        "category": "产品",
+        "publishedAt": "05:55",
+        "importance": 3,
+        "readTime": "1 分钟",
+        "url": "https://www.producthunt.com/",
+        "summary": "今天上榜的一批 AI 产品都在强调每日自动生成、摘要和可分享卡片。工具不再只追求功能完整，而是把用户每天能带走的结果包装得更清楚。",
+        "whyItMatters": "这对晨报类产品很有启发：用户真正分享的是判断和节省的时间。"
+      },
+      {
+        "id": "github-release-watch",
+        "title": "热门开源项目发布更频繁，版本摘要成为刚需",
+        "sourceName": "GitHub Releases",
+        "sourceType": "repo",
+        "category": "开源",
+        "publishedAt": "04:30",
+        "importance": 4,
+        "readTime": "2 分钟",
+        "url": "https://github.com/",
+        "summary": "AI 编程、数据库和前端工具链项目更新密度很高。单纯订阅 release 邮件已经不够，开发者更需要按影响面排序的升级摘要。",
+        "whyItMatters": "自定义 GitHub release 来源可以成为这个产品区别于普通新闻聚合器的关键能力。"
+      }
+    ]
+  }
+}

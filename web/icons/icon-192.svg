@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="晨间科技">
+  <rect width="192" height="192" rx="42" fill="#14213D"/>
+  <circle cx="62" cy="64" r="24" fill="#F5D6A7"/>
+  <path d="M38 124c22-24 45-36 70-36 23 0 39 10 54 30v34H38z" fill="#DFE8DA"/>
+  <path d="M52 126h88" stroke="#14213D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M60 146h58" stroke="#14213D" stroke-width="10" stroke-linecap="round"/>
+</svg>

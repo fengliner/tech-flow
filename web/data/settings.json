@@ -1,0 +1,8 @@
+{
+  "briefTime": "08:00",
+  "voice": "calm_male",
+  "maxItems": 10,
+  "dailyBudgetCents": 30,
+  "includeCommunity": true,
+  "cacheAudio": true
+}

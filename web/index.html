@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f5efe3" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="晨间科技" />
+    <title>晨间科技</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icons/icon-192.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="view view-active" id="brief-view" aria-labelledby="brief-title">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow" id="today-date">今日晨报</p>
+            <h1 id="brief-title">晨间科技</h1>
+          </div>
+          <span class="time-badge" id="generated-at">08:00</span>
+        </header>
+
+        <section class="hero" aria-label="晨报播放器">
+          <p class="hero-label">通勤简报</p>
+          <h2 id="brief-greeting">正在加载晨报...</h2>
+          <div class="stats">
+            <span id="duration">-- 分钟</span>
+            <span id="item-count">-- 条重点</span>
+            <span id="saved-minutes">省 -- 分钟</span>
+          </div>
+          <div class="player-actions">
+            <button class="primary-button" id="play-brief" type="button">
+              <span id="play-icon">▶</span>
+              <span id="play-text">开始收听</span>
+            </button>
+            <button class="icon-button" id="share-brief" type="button" aria-label="分享晨报">↗</button>
+          </div>
+          <p class="now-playing" id="now-playing" hidden></p>
+        </section>
+
+        <div class="section-title">
+          <h2>今日重点</h2>
+          <span id="source-count">-- 个来源</span>
+        </div>
+
+        <div class="brief-list" id="brief-list"></div>
+      </section>
+
+      <section class="view" id="sources-view" aria-labelledby="sources-title">
+        <header class="page-header">
+          <p class="eyebrow">来源管理</p>
+          <h1 id="sources-title">让晨报更像你自己的雷达</h1>
+        </header>
+
+        <form class="panel source-form" id="source-form">
+          <label>
+            <span>名称</span>
+            <input id="source-name" name="name" autocomplete="off" placeholder="例如 Anthropic Blog" required />
+          </label>
+          <label>
+            <span>链接</span>
+            <input id="source-url" name="url" inputmode="url" placeholder="RSS、网站、GitHub Releases" required />
+          </label>
+          <label>
+            <span>类型</span>
+            <select id="source-type" name="type">
+              <option value="rss">RSS</option>
+              <option value="official">官网</option>
+              <option value="community">社区</option>
+              <option value="repo">代码仓库</option>
+            </select>
+          </label>
+          <button class="primary-button" type="submit">添加来源</button>
+        </form>
+
+        <div class="section-title">
+          <h2>已启用来源</h2>
+          <span id="enabled-count">-- / --</span>
+        </div>
+        <div class="source-list" id="source-list"></div>
+      </section>
+
+      <section class="view" id="settings-view" aria-labelledby="settings-title">
+        <header class="page-header">
+          <p class="eyebrow">偏好设置</p>
+          <h1 id="settings-title">控制时间、声音和 AI 花销</h1>
+        </header>
+
+        <form class="panel settings-form" id="settings-form">
+          <label class="setting-row">
+            <span>
+              <strong>晨报时间</strong>
+              <small>每天生成和提醒的默认时间</small>
+            </span>
+            <input id="brief-time" name="briefTime" type="time" />
+          </label>
+
+          <label class="setting-row">
+            <span>
+              <strong>播报声音</strong>
+              <small>后端接入 TTS 时使用</small>
+            </span>
+            <select id="voice" name="voice">
+              <option value="calm_male">沉稳男声</option>
+              <option value="clear_female">清爽女声</option>
+              <option value="fast_news">快速播报</option>
+            </select>
+          </label>
+
+          <label class="setting-row">
+            <span>
+              <strong>每日条数</strong>
+              <small>减少噪音，保留真正值得看的内容</small>
+            </span>
+            <select id="max-items" name="maxItems">
+              <option value="6">6 条</option>
+              <option value="8">8 条</option>
+              <option value="10">10 条</option>
+              <option value="12">12 条</option>
+              <option value="15">15 条</option>
+            </select>
+          </label>
+
+          <label class="setting-row">
+            <span>
+              <strong>每日 AI 预算</strong>
+              <small>达到预算后只使用缓存摘要</small>
+            </span>
+            <select id="daily-budget" name="dailyBudgetCents">
+              <option value="10">10 分</option>
+              <option value="20">20 分</option>
+              <option value="30">30 分</option>
+              <option value="50">50 分</option>
+              <option value="100">100 分</option>
+            </select>
+          </label>
+
+          <label class="switch-row">
+            <span>
+              <strong>包含社区热帖</strong>
+              <small>加入 HN、Product Hunt 等来源</small>
+            </span>
+            <input id="include-community" name="includeCommunity" type="checkbox" />
+          </label>
+
+          <label class="switch-row">
+            <span>
+              <strong>缓存公共音频</strong>
+              <small>复用同一份晨报音频，降低成本</small>
+            </span>
+            <input id="cache-audio" name="cacheAudio" type="checkbox" />
+          </label>
+
+          <button class="primary-button" type="submit">保存设置</button>
+        </form>
+
+        <section class="panel cost-panel">
+          <h2>推荐成本策略</h2>
+          <p>公共来源每天生成一份基础晨报。</p>
+          <p>自定义来源只做增量摘要和去重。</p>
+          <p>音频优先复用，个性化音频放到付费层。</p>
+        </section>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="主导航">
+      <button class="nav-item active" data-target="brief-view" type="button">晨报</button>
+      <button class="nav-item" data-target="sources-view" type="button">来源</button>
+      <button class="nav-item" data-target="settings-view" type="button">设置</button>
+    </nav>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+    <script src="app.js" defer></script>
+  </body>
+</html>

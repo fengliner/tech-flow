@@ -1,0 +1,25 @@
+{
+  "name": "morning-tech-brief",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A minimal H5 PWA MVP for AI and tech morning briefs.",
+  "scripts": {
+    "dev": "node server/index.js",
+    "generate": "node scripts/generate-brief.js",
+    "build:static": "node scripts/build-static.js",
+    "mock": "node server/index.js",
+    "icons": "node scripts/generate-icons.js",
+    "check": "node scripts/check-json.js"
+  },
+  "keywords": [
+    "pwa",
+    "h5",
+    "ai-news",
+    "tts",
+    "trend-monitor"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

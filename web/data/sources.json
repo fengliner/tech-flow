@@ -1,0 +1,38 @@
+[
+  {
+    "id": "openai-news",
+    "name": "OpenAI News",
+    "type": "official",
+    "url": "https://openai.com/news/rss.xml",
+    "enabled": true,
+    "cadence": "daily",
+    "note": "官方 AI 产品与研究动态"
+  },
+  {
+    "id": "hacker-news",
+    "name": "Hacker News",
+    "type": "community",
+    "url": "https://news.ycombinator.com/rss",
+    "enabled": true,
+    "cadence": "daily",
+    "note": "开发者社区热度"
+  },
+  {
+    "id": "github-blog",
+    "name": "GitHub Blog",
+    "type": "repo",
+    "url": "https://github.blog/feed/",
+    "enabled": true,
+    "cadence": "daily",
+    "note": "GitHub 产品、工程与开源动态"
+  },
+  {
+    "id": "github-changelog",
+    "name": "GitHub Changelog",
+    "type": "repo",
+    "url": "https://github.blog/changelog/feed/",
+    "enabled": true,
+    "cadence": "daily",
+    "note": "GitHub 功能更新和开发者工具变化"
+  }
+]
